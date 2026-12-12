@@ -1,0 +1,12 @@
+{
+ "Tomato___Bacterial_spot": ["Bacterial spot", "Small dark or water-soaked spots, sometimes with yellow halos.", "Avoid overhead watering; use clean tools and seek local agricultural advice."],
+ "Tomato___Early_blight": ["Early blight", "Brown spots with concentric rings, often on older leaves.", "Remove affected debris, rotate crops and improve airflow."],
+ "Tomato___Late_blight": ["Late blight", "Irregular dark water-soaked lesions; rapid deterioration in humid weather.", "Seek prompt expert confirmation and avoid moving affected plant material."],
+ "Tomato___Leaf_Mold": ["Leaf mold", "Yellow patches above and olive-colored growth beneath leaves.", "Reduce humidity and improve ventilation."],
+ "Tomato___Septoria_leaf_spot": ["Septoria leaf spot", "Small circular spots with pale centers and dark margins.", "Reduce leaf wetness and remove affected debris."],
+ "Tomato___Spider_mites Two-spotted_spider_mite": ["Spider mites", "Fine yellow stippling, bronzing and sometimes webbing.", "Inspect leaf undersides and consult local integrated pest management guidance."],
+ "Tomato___Target_Spot": ["Target spot", "Brown lesions that may develop concentric rings.", "Improve airflow and obtain expert confirmation."],
+ "Tomato___Tomato_Yellow_Leaf_Curl_Virus": ["Yellow leaf curl virus", "Upward curling, yellowing and stunted growth.", "Inspect for whiteflies and seek local advice on vector management."],
+ "Tomato___Tomato_mosaic_virus": ["Tomato mosaic virus", "Mottled light and dark green patterns and distorted leaves.", "Sanitize tools and avoid handling healthy plants after affected plants."],
+ "Tomato___healthy": ["Healthy tomato leaf", "No obvious disease pattern recognized by this model.", "Continue regular monitoring; a healthy prediction does not rule out disease."]
+}
